@@ -1,0 +1,30 @@
+{
+  "name": "stageguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-DB staging & test environment exfiltration firewall, referential-safe HMAC PII/secret anonymizer & 10-rule CI gate via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "stageguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "staging-security",
+    "test-environment-exfiltration",
+    "pii-anonymizer",
+    "seed-sanitizer",
+    "secret-scanning",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

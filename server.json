@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/stageguard-x402",
+  "description": "Staging & test environment exfiltration firewall, referential-safe HMAC PII/secret anonymizer & 10-rule CI gate.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/stageguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stageguard.psyverse.fun/mcp"
+    }
+  ]
+}
