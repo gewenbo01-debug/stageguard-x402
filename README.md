@@ -1,5 +1,7 @@
 # StageGuard x402 · Staging Exfiltration Firewall & Referential Anonymizer
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-stageguard-x402-9b976781/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-stageguard-x402-9b976781)
+
 Zero-dependency 10-rule staging & testing environment exfiltration firewall, referential-safe HMAC-SHA256 SQL/JSON PII anonymizer, and CI/HAR leak gate.
 
 ## Links
