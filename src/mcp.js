@@ -27,7 +27,7 @@ const TOOL_LIST = [
       type: "object",
       additionalProperties: false,
       properties: {
-        payloadText: { type: "string", maxLength: 524288, description: "SQL dump, .env.staging, HAR trace, or fixture snippet to audit" },
+        payloadText: { type: "string", maxLength: 524288, description: "SQL dump, staging config, HAR trace, or fixture snippet to audit" },
         environment: { type: "string", description: "Target environment label (staging, preview-pr, test)" },
         piiRecords: { type: "number", minimum: 1, description: "Approximate row count for breach blast-radius estimate" },
         sample: { type: "boolean", description: "Return calibrated staging leak audit sample" },
